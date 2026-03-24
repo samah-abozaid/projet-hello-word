@@ -1,0 +1,152 @@
+
+/* *****************************************************************
+TOOLS
+***************************************************************** */
+* {
+    box-sizing: border-box; /* On spécifie que la largeur (width) de chaque boîte comprend le padding et la bordure (par défaut, c'est seulement la largeur du contenu) */
+}
+
+html {
+    font-size: 62.5%; 
+}
+
+body {
+    font-size: 1.6rem; 
+}
+
+/*******************************************************************************
+GENERALITES
+*******************************************************************************/
+
+/* Le corps du document */
+body {
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    font-family:  'Lato', sans-serif;
+    color: #333;
+    background-color: white;
+    font-weight:normal;
+    width:100%;
+}
+
+/* Le titre principal */
+h1 {
+    font-size: 2.8125rem;
+    color: #007eb3;
+}
+
+/* Le titre de second niveau */
+h2 {
+    font-size: 1.875em;
+   font-weight:normal;
+    color: #333;
+}
+
+/* Le titre de troisième niveau */
+h3 {
+    font-size: 1.5625rem;
+    font-weight:normal;
+}
+
+/* Les liens */
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+p {
+  word-spacing: 10px; /* espace entre les mots */
+  color: #333;
+}
+
+article {
+    background-color: #fff;
+    padding: 1em;
+}
+
+/*******************************************************************************
+LAYOUT
+*******************************************************************************/
+
+/* Le container permet de limiter la largeur d'un contenu */
+.layout{
+    max-width:900px;
+    margin:auto;
+    /*border:1px solid rgba(0 ,0,0,0.2);*/
+}
+
+.container {
+    max-width: 80%; /* On donne une largeur au container */
+    margin: auto; 
+    /* On centre son contenu */
+}
+
+/* L'entête de la page */
+.header {
+    text-align: center;
+    background-color: white;
+    color: blue;
+}
+
+nav{
+    background-color:#007eb3;
+}
+
+h1,
+h2{
+   text-transform: uppercase;
+}
+
+section{
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+.main-content {
+    padding: 2em;
+}
+
+.box{
+    display:flex;
+    gap:30px;
+}
+
+ /*Le pied de page */
+.footer {
+    text-align: center;
+    background-color: #007eb3;
+    padding: 2em;
+    color: white;
+}
+
+.flex >*{
+    padding: 0.5em;
+    border: 1px solid rgba(0, 0, 0, 0.2); 
+    border-radius:6px;
+    background-color: #007eb3;
+    color:white;
+}
+
+.flex{
+     display:flex;
+    gap:5px;
+}
+
+.flex >*:hover{
+    background-color:lightgray;
+}
+
+.flex >*:activ{
+    background-color:#d6dbdb;
+}
+
+
+.flex >*:visited{
+    background-color:#4441;
+}
